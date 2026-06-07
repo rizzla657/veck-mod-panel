@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GG Calc v1.1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <button id="themeButton" class="theme-button">Light Mode</button>
+  <main class="app">
+    <h1>Calculator app</h1>
+    <p class="subtitle">Enter two names to see results</p>
+
+    <div class="calculator">
+      <input id="nameOne" type="text" placeholder="First name" />
+      <input id="nameTwo" type="text" placeholder="Second name" />
+
+      <button id="goButton">Calculate</button>
+
+      <div id="result" class="result hidden">
+        <div class="heart">♥</div>
+        <h2 id="percent">0%</h2>
+        <p id="message"></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
